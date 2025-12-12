@@ -1,0 +1,6 @@
+LOAD DATA
+INFILE 'C:\data\book_author.csv'
+INTO TABLE Book_Author
+APPEND
+FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
+(Book_ID, Author_ID)

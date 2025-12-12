@@ -1,0 +1,6 @@
+LOAD DATA
+INFILE 'C:\data\author.csv'
+INTO TABLE Author
+APPEND
+FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
+(Name, Surname)
